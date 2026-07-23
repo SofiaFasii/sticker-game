@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sticker-game/static/css/main.e6c13ad2.css",
+    "main.js": "/sticker-game/static/js/main.500a4a67.js",
+    "static/js/453.a27aeb7e.chunk.js": "/sticker-game/static/js/453.a27aeb7e.chunk.js",
+    "index.html": "/sticker-game/index.html",
+    "main.e6c13ad2.css.map": "/sticker-game/static/css/main.e6c13ad2.css.map",
+    "main.500a4a67.js.map": "/sticker-game/static/js/main.500a4a67.js.map",
+    "453.a27aeb7e.chunk.js.map": "/sticker-game/static/js/453.a27aeb7e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.500a4a67.js"
+  ]
+}
