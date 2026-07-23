@@ -5,9 +5,9 @@ class Sticker extends Component{
     render(){
         const {sticker, onSelect} = this.props
         return(
-            <Card onClick={() => onSelect(sticker.label)}>
-                <CardImg src={sticker.img} ult={sticker.label}/>
+            <Card onClick={() => onSelect(sticker.label, sticker.img)}>
                 <CardTitle>{sticker.label}</CardTitle>
+                <CardImg src={sticker.img} alt={sticker.label}/>
             </Card>
         )
     }
